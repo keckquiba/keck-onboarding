@@ -42,7 +42,7 @@ INC1955079
 - [x] Open ticket with ambra to disable user login/registration for [share URLs](https://usc.ambrahealth.com/organization/groups)
 - [x] Doctor's app!
 
-## 12/14
+## 12/11
 - [x] Review radiology onboarding meeting notes. [Workflow graph](./rad_onboarding_notes.md)
 - [x] Update PET/CT templates such that the default templates open to normal body CT templates (in progress)
 - [x] UAH merges
@@ -52,3 +52,4 @@ INC1955079
 [<< Week 13](./week_13.md) | [Week 15 >>](./week_15.md)
 <br></br>
 ***[Home](./README.md)***
+
